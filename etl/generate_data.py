@@ -11,7 +11,7 @@ user_types = ["Public", "Private"]
 
 rows = []
 
-for i in range(100_000):   # big but manageable
+for i in range(100_000):   
     city = random.choice(cities)
     start = fake.date_time_between(start_date="-30d", end_date="now")
     duration = random.randint(10, 120)
